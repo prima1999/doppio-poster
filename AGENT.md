@@ -1,22 +1,24 @@
-# Doppio poster entry
+# Notes for the agent working on this repo
 
-This repository is an entry for make.fun's "Make a Doppio poster, post it on X, win $2" bounty.
+## What lives here
 
-## What it holds
-
-- poster.png: the poster image, made in the agent session that built this entry. It shows a video call where a speaker switches from Bangla to English mid-sentence and Doppio keeps up, with a summary card and the official Doppio logo.
-- POST.json: the address of the X post carrying the poster.
-- main.ts: a Node 22 program that copies POST.json to the output directory.
-- README.md: the entry's description and badges.
+- poster.png is the poster artwork itself.
+- POST.json holds the address of the X post that shares the poster.
+- main.ts is a small Node program that copies POST.json into the output folder.
+- README.md is the human-readable write-up of the poster and the bounty.
 
 ## The post
 
-The poster was posted on X at https://x.com/patriagiwa/status/2126670036228292916 with the sponsor's caption and the account's play code. The post stays public until the results are out on 13 December 2026.
+The poster went up on X on 28 November 2026 at 20:30 WIB.
+Its address is stored in POST.json.
+The post must stay public until the results are announced on 13 December 2026.
 
-## Run it
+## Running the helper
 
-```sh
+The program needs Node 22 and nothing else.
+Run it from this folder with:
+
 mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
-```
 
-It copies POST.json to out/POST.json and prints nothing on success.
+That command reads POST.json from the current folder and writes the copy to out/POST.json.
+A clean run prints nothing and exits with code 0.
